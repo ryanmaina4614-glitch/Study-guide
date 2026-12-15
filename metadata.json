@@ -1,0 +1,6 @@
+{
+  "name": "COA Exam Revision & PDF Guide",
+  "description": "High-yield Computer Organization and Architecture exam revision sheet with instant PDF download, register tables, instruction cycle RTN, bus architecture, memory hierarchy, and common exam traps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
